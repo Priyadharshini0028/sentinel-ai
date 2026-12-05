@@ -4,7 +4,7 @@
 **Name:** Priyadharshini S
 **College / Roll Number:** Madras Institute of Technology,Chennai|Roll.No-2023503554  
 **GitHub Repository:** 	https://github.com/Priyadharshini0028/sentinel-ai
-**Target Commit SHA:** [Fill after final commit]
+**Target Commit SHA:** bf3574477f7ffe652f8b3100f64fa6144fa8dac7
 
 ## 1. Problem Definition
 
